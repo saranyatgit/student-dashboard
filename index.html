@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="sidebar">
+
+    <h2>🎓 Student Portal</h2>
+    <p class="portal-subtitle">
+        Academic Dashboard
+    </p>
+
+    <ul>
+        <li onclick="showPage('home')">
+            <span>🏠</span> Home
+        </li>
+
+        <li onclick="showPage('activities')">
+            <span>📋</span> Activities
+        </li>
+
+        <li onclick="showPage('schedule')">
+            <span>📅</span> Schedule
+        </li>
+
+        <li onclick="showPage('exams')">
+            <span>📝</span> Exams
+        </li>
+
+        <li onclick="logout()">
+            <span>🚪</span> Logout
+        </li>
+    </ul>
+
+</div>
+
+
+    <div class="main-content">
+
+        <div class="header">
+
+            <h1>Welcome Back, Saranya 👋</h1>
+            <p>Student Dashboard Portal</p>
+
+        </div>
+
+
+        <div id="home" class="page">
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Projects</h3>
+                    <p>5</p>
+                </div>
+
+                <div class="card">
+                    <h3>CGPA</h3>
+                    <p>8.3</p>
+                </div>
+
+                <div class="card">
+                    <h3>clubs involved</h3>
+                    <p>2</p>
+                </div>
+
+               
+
+            </div>
+
+            <div class="profile-card">
+
+                <h2>Profile Information</h2>
+
+                <div class="profile-grid">
+
+                    <div>
+                        <label>Name</label>
+                        <p>Saranya</p>
+                    </div>
+
+                    <div>
+                        <label>Year</label>
+                        <p>III Year</p>
+                    </div>
+
+                    <div>
+                        <label>Department</label>
+                        <p>CSE</p>
+                    </div>
+
+                    <div>
+                        <label>Interested Domain</label>
+                        <p>Cyber Security</p>
+                    </div>
+
+                    <div>
+                        <label>Projects</label>
+                        <p>Student Portal, Fruit Price Prediction</p>
+                    </div>
+
+                    <div>
+                        <label>Groups Involved</label>
+                        <p>Coding Club, Cyber Club</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+       
+
+
+<div id="activities" class="page hidden">
+
+    <div class="section-card">
+
+        <h2>📋 Progress Tracker</h2>
+
+        <div class="activity-form">
+
+            <input
+                type="text"
+                id="activityInput"
+                placeholder="Enter activity">
+
+            <button onclick="addActivity()">
+                Add Task
+            </button>
+
+        </div>
+
+        <table class="activity-table">
+
+            <thead>
+                <tr>
+                    <th>Status</th>
+                    <th>Activity</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="activityTable">
+
+               
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+       
+
+
+<div id="schedule" class="page hidden">
+
+    <div class="section-card">
+
+        <h2>📅 Today's Schedule</h2>
+
+        <table>
+
+            <tr>
+                <th>Time</th>
+                <th>Subject</th>
+                <th>Faculty</th>
+                <th>Room</th>
+            </tr>
+
+            <tr>
+                <td>09:00 AM</td>
+                <td>DBMS</td>
+                <td>Priya Mam</td>
+                <td>A101</td>
+            </tr>
+
+            <tr>
+                <td>10:00 AM</td>
+                <td>Computer Networks</td>
+                <td>Ravi Sir</td>
+                <td>A102</td>
+            </tr>
+
+            <tr>
+                <td>11:15 AM</td>
+                <td>Python Lab</td>
+                <td>Kumar Sir</td>
+                <td>Lab 3</td>
+            </tr>
+
+            <tr>
+                <td>02:00 PM</td>
+                <td>Project Review</td>
+                <td>Guide</td>
+                <td>Project Hall</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+       
+
+
+<div id="exams" class="page hidden">
+
+    <div class="section-card">
+
+        <h2>📝 Exam Services</h2>
+
+        <div class="exam-buttons">
+
+            <button class="hall-btn">
+                📄 Download Hall Ticket
+            </button>
+
+            <button class="result-btn">
+                📊 View Results
+            </button>
+
+        </div>
+
+        <br>
+
+        <h3>Upcoming Exams</h3>
+
+        <table>
+
+            <tr>
+                <th>Subject</th>
+                <th>Date</th>
+            </tr>
+
+            <tr>
+                <td>DBMS</td>
+                <td>15 June 2026</td>
+            </tr>
+
+            <tr>
+                <td>Computer Networks</td>
+                <td>20 June 2026</td>
+            </tr>
+
+            <tr>
+                <td>Operating Systems</td>
+                <td>25 June 2026</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+    </div>
+  
+    <script src="script.js"></script>
+
+</body>
+
+</html>
