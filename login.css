@@ -10,7 +10,7 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    background:#1477e6;
+    background:#66a7b8;
 }
 
 .container{
@@ -32,8 +32,8 @@ body{
 
     background:linear-gradient(
         180deg,
-        #0f63d6,
-        #002ea8
+        #cef7ff,
+        #346369
     );
 
     color:white;
@@ -63,7 +63,7 @@ body{
     border:none;
     border-radius:40px;
 
-    background:#1f8dff;
+    background:#60abfd;
     color:white;
 
     font-size:16px;
@@ -128,7 +128,7 @@ body{
     border:none;
     border-radius:40px;
 
-    background:#1477e6;
+    background:#5aa7ff;
     color:white;
 
     font-size:16px;
@@ -140,7 +140,7 @@ body{
 }
 
 .right-panel button:hover{
-    background:#0f63d6;
+    background:#0faed6;
     transform:translateY(-2px);
 }
 

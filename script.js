@@ -7,7 +7,7 @@ if(
 }
 
 
-/* PAGE NAVIGATION */
+
 
 function showPage(pageId){
 
@@ -24,7 +24,7 @@ function showPage(pageId){
 }
 
 
-/* LOAD ACTIVITIES */
+
 
 function loadActivities(){
 
@@ -91,7 +91,7 @@ function loadActivities(){
 }
 
 
-/* ADD ACTIVITY */
+
 
 function addActivity(){
 
@@ -133,7 +133,7 @@ function addActivity(){
 }
 
 
-/* DELETE ACTIVITY */
+
 
 function deleteTask(id){
 
@@ -154,7 +154,7 @@ function deleteTask(id){
 }
 
 
-/* UPDATE ACTIVITY STATUS */
+
 
 function toggleTask(id, status){
 
@@ -183,7 +183,6 @@ function toggleTask(id, status){
 }
 
 
-/* LOGOUT */
 
 function logout(){
 
@@ -196,7 +195,7 @@ function logout(){
 }
 
 
-/* INITIAL LOAD */
+
 
 window.onload = function(){
 
